@@ -1,6 +1,6 @@
-# Snake AI
+# Snake ML
 
-A deep reinforcement learning project that teaches an AI agent to play Snake using PyTorch and Deep Q-Learning.
+A deep reinforcement learning project that teaches a ML model to play Snake using PyTorch and Deep Q-Learning.
 
 ## 🚀 Features
 
@@ -46,7 +46,7 @@ source venv/bin/activate  # On Windows: .\venv\Scripts\activate
 
 ## 🎮 Usage
 
-### Training the AI
+### Training the model
 
 ```bash
 python src/main.py
@@ -64,7 +64,7 @@ Then open your browser and navigate to `http://localhost:6006`
 
 ### Project Structure
 ```
-snake-ai/
+snake-ml/
 ├── src/
 │   ├── game/           # Snake game implementation
 │   ├── ai/             # AI/ML models and training
