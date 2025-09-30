@@ -26,8 +26,8 @@ For GPU acceleration (optional but recommended):
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/caleb-wells/snake-ai.git
-cd snake-ai
+git clone https://github.com/caleb-wells/snake-ml.git
+cd snake-ml
 ```
 
 2. Run the setup script:
